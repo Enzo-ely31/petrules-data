@@ -1,7 +1,9 @@
 {
  "changed": {
   "AE": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-united-arab-emirates"
+   "https://moccae.gov.ae/en/services/animal-health-certificate-for-export-re-export-of-live-animals",
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-united-arab-emirates",
+   "https://www.moccae.gov.ae/en/services/import-permit-pets"
   ],
   "AG": [
    "https://www.aphis.usda.gov/aphis/pet-travel/by-country/pettravel-antigua-barbuda"
@@ -23,28 +25,31 @@
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-australia"
   ],
   "AW": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-aruba",
-   "https://www.aphis.usda.gov/regionalization-evaluation-services/region-health-status"
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-aruba"
   ],
   "BB": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-barbados"
   ],
   "BF": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-burkina-faso"
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-burkina-faso",
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/burkina-faso/conseils-aux-voyageurs-entree-sejour"
   ],
   "BH": [
    "https://services.bahrain.bh/wps/portal/en/BSP/GSX-UI-EServiceDetails?esID=2177",
    "https://www.aphis.usda.gov/pet-travel/pet-travel-united-states-bahrain"
   ],
+  "BJ": [
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/benin/conseils-aux-voyageurs-entree-sejour"
+  ],
   "BM": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bermuda"
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bermuda",
+   "https://www.gov.bm/importing-animals-bermuda"
   ],
   "BO": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bolivia"
   ],
   "BR": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-brazil",
-   "https://www.gov.br/agricultura/pt-br/assuntos/vigilancia-agropecuaria/animais-estimacao/entrar-no-brasil",
    "https://www.gov.br/pt-br/servicos/viajar-para-outro-pais-com-seu-cao-ou-gato-chile-cvi"
   ],
   "BS": [
@@ -54,7 +59,8 @@
    "https://www.bbs.bt/?p=232904"
   ],
   "BW": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-botswana"
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-botswana",
+   "https://www.gov.uk/export-health-certificates/export-cats-and-dogs-to-botswana-certificate-3893"
   ],
   "BY": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-belarus"
@@ -68,11 +74,17 @@
   "CG": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-republic-congo-brazzaville"
   ],
+  "CH": [
+   "https://www.blv.admin.ch/en/travelling-with-dogs-cats-and-ferrets"
+  ],
   "CI": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-ivory-coast"
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-ivory-coast",
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/cote-d-ivoire/conseils-aux-voyageurs-entree-sejour",
+   "https://www.gov.uk/export-health-certificates/export-cats-and-dogs-to-the-ivory-coast-certificate-3927"
   ],
   "CM": [
-   "https://www.aphis.usda.gov/pet-travel/pet-travel-united-states-cameroon"
+   "https://www.aphis.usda.gov/pet-travel/pet-travel-united-states-cameroon",
+   "https://www.gov.uk/export-health-certificates/export-cats-and-dogs-to-cameroon-certificate-3038"
   ],
   "CN": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-china"
@@ -87,15 +99,12 @@
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-curacao"
   ],
   "CZ": [
+   "https://en.svscr.cz/animal-health/travelling-with-pet-animals/",
    "https://en.svscr.cz/animal-welfare/ponits-of-entry/"
   ],
   "DJ": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export"
-  ],
-  "DK": [
-   "https://en.foedevarestyrelsen.dk/animals/animal-welfare/danish-legislation-on-dogs",
-   "https://en.foedevarestyrelsen.dk/animals/travelling-with-pet-animals",
-   "https://en.foedevarestyrelsen.dk/animals/travelling-with-pet-animals/travellers-point-of-entry-in-denmark"
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export",
+   "https://www.aphis.usda.gov/print/pdf/node/3735"
   ],
   "DO": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-dominican-republic"
@@ -107,22 +116,29 @@
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-egypt"
   ],
   "ER": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export"
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export",
+   "https://www.aphis.usda.gov/print/pdf/node/3735"
   ],
   "ES": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-spain"
   ],
   "ET": [
-   "https://www.aphis.usda.gov/pet-travel/pet-travel-united-states-ethopia"
+   "https://www.aphis.usda.gov/pet-travel/pet-travel-united-states-ethopia",
+   "https://www.gov.uk/export-health-certificates/export-cats-to-ethiopia-certificate-7361",
+   "https://www.gov.uk/export-health-certificates/export-dogs-to-ethiopia-certificate-6543"
   ],
   "FI": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-finland-malta-ireland-including-northern"
   ],
+  "FK": [
+   "https://www.gov.fk/agriculture/biosecurity/importing-exporting/"
+  ],
   "GA": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export"
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export",
+   "https://www.aphis.usda.gov/print/pdf/node/3735"
   ],
   "GB": [
-   "https://www.daera-ni.gov.uk/articles/travelling-pets"
+   "https://www.gov.uk/government/publications/pet-travel-approved-air-sea-rail-and-charter-routes-for-the-movement-of-pets/approved-air-routes-for-pet-travel"
   ],
   "GD": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-grenada"
@@ -134,7 +150,11 @@
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-french-guyana"
   ],
   "GH": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-ghana"
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-ghana",
+   "https://www.gov.uk/export-health-certificates/export-cats-and-dogs-to-ghana-certificate-3901"
+  ],
+  "GM": [
+   "https://www.gov.uk/export-health-certificates/export-dogs-to-the-gambia-certificate-6544"
   ],
   "GN": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-guinea"
@@ -143,15 +163,27 @@
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-france",
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-guadeloupe"
   ],
+  "GQ": [
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/guinee-equatoriale/conseils-aux-voyageurs-entree-sejour",
+   "https://www.gov.uk/export-health-certificates/export-cats-and-dogs-to-equatorial-guinea-certificate-4798"
+  ],
   "GT": [
    "https://agn.gt/guatemala-emite-requisitos-para-ingreso-y-egreso-de-mascotas/",
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-guatemala"
   ],
   "GW": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export"
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export",
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/guinee-bissao/conseils-aux-voyageurs-entree-sejour"
+  ],
+  "GY": [
+   "https://agriculture.gov.gy/?p=1995"
   ],
   "HN": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-honduras"
+  ],
+  "HR": [
+   "http://www.veterinarstvo.hr/default.aspx?id=1083",
+   "http://www.veterinarstvo.hr/default.aspx?id=1170"
   ],
   "ID": [
    "https://direct.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-indonesia",
@@ -163,9 +195,6 @@
   ],
   "IL": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-israel"
-  ],
-  "IM": [
-   "https://gov.im/categories/travel-traffic-and-motoring/travelling-with-pets"
   ],
   "IN": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-india"
@@ -183,7 +212,8 @@
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-jamaica"
   ],
   "KE": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-kenya"
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-kenya",
+   "https://www.gov.uk/export-health-certificates/export-cats-and-dogs-to-kenya-certificate-2913"
   ],
   "KG": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-kyrgyzstan"
@@ -211,6 +241,9 @@
   "LC": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-st-lucia"
   ],
+  "LI": [
+   "https://www.blv.admin.ch/en/travelling-with-dogs-cats-and-ferrets"
+  ],
   "LK": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-sri-lanka"
   ],
@@ -223,6 +256,9 @@
   "MF": [
    "https://www.aphis.usda.gov/pet-travel/pet-travel-united-states-st-maarten-st-martin",
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-france"
+  ],
+  "MG": [
+   "https://www.gov.uk/export-health-certificates/export-cats-and-dogs-to-madagascar-certificate-3951"
   ],
   "MH": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-marshall-islands"
@@ -250,6 +286,9 @@
   "MU": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mauritius"
   ],
+  "MW": [
+   "https://www.gov.uk/export-health-certificates/export-cats-and-dogs-to-malawi-certificate-3944"
+  ],
   "MX": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mexico"
   ],
@@ -259,13 +298,15 @@
   ],
   "MZ": [
    "https://aimnews.org/2024/04/02/governo-interdita-importacao-de-caes-perigosos/",
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mozambique"
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mozambique",
+   "https://www.gov.uk/export-health-certificates/export-cats-and-dogs-to-mozambique-certificate-4143"
   ],
   "NA": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-namibia"
   ],
   "NG": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-nigeria"
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-nigeria",
+   "https://www.gov.uk/export-health-certificates/export-cats-and-dogs-to-nigeria-certificate-3713"
   ],
   "NI": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-nicaragua"
@@ -274,7 +315,8 @@
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-finland-malta-ireland-including-northern"
   ],
   "NZ": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-new-zealand"
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-new-zealand",
+   "https://www.mpi.govt.nz/bring-send-to-nz/pets-travelling-to-nz/bringing-cats-and-dogs-to-nz/"
   ],
   "PA": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-panama"
@@ -283,11 +325,12 @@
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-peru"
   ],
   "PF": [
-   "https://www.mes-demarches.gov.pf/commencer/import-chien-chat-avion",
-   "https://www.service-public.pf/biosecurite/accueil/particuliers/importation-de-chiens/"
+   "https://www.mes-demarches.gov.pf/commencer/import-chien-chat-avion"
   ],
   "PH": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-philippines"
+   "https://philippine-embassy.de/bringing-live-pets-animals-and-plants-to-the-philippines/",
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-philippines",
+   "https://www.bai.gov.ph/Stakeholders/PetImport"
   ],
   "PK": [
    "https://direct.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-pakistan"
@@ -308,14 +351,17 @@
    "https://naama.sa",
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-saudi-arabia"
   ],
-  "SE": [
-   "https://jordbruksverket.se/languages/english/swedish-board-of-agriculture/animals/pets---trade-and-travel/movement-of-dogs-cats-and-ferrets"
-  ],
   "SG": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-singapore"
   ],
+  "SH": [
+   "https://www.gov.uk/export-health-certificates/export-cats-and-dogs-to-st-helena-certificate-3921"
+  ],
   "SI": [
-   "https://www.gov.si/zbirke/storitve/seznam-vstopnih-tock-v-republiki-sloveniji-za-netrgovske-premike-hisnih-zivali-in-hisnih-ptic-iz-tretjih-drzav/"
+   "https://www.gov.si/podrocja/kmetijstvo-gozdarstvo-in-prehrana/uvoz-izvoz-in-trgovanje-z-zivalmi-rastlinami-rastlinskimi-in-zivalskimi-proizvodi/potovanje-s-hisnimi-ljubljencki/"
+  ],
+  "SL": [
+   "https://www.gov.uk/export-health-certificates/export-cats-and-dogs-to-sierra-leone-certificate-6548"
   ],
   "SN": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-senegal"
@@ -327,7 +373,8 @@
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-st-maarten"
   ],
   "SZ": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export"
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export",
+   "https://www.aphis.usda.gov/print/pdf/node/3735"
   ],
   "TC": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-turks-caico-islands"
@@ -349,18 +396,18 @@
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-taiwan"
   ],
   "TZ": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-tanzania"
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-tanzania",
+   "https://www.gov.uk/export-health-certificates/export-cats-and-dogs-to-tanzania-certificate-3129"
   ],
   "UA": [
    "https://dpss.gov.ua/news/vvezennia-domashnikh-tvaryn-v-ukrainu",
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-ukraine"
   ],
-  "US": [
-   "https://www.aphis.usda.gov/regionalization-evaluation-services/region-health-status"
+  "UG": [
+   "https://www.gov.uk/export-health-certificates/export-cats-and-dogs-to-uganda-certificate-3925"
   ],
   "UY": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-uruguay",
-   "https://www.gub.uy/tramites/solicitud-egreso-mascotas-uruguay"
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-uruguay"
   ],
   "UZ": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-uzbekistan"
@@ -379,6 +426,12 @@
   ],
   "ZA": [
    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-south-africa"
+  ],
+  "ZM": [
+   "https://www.gov.uk/export-health-certificates/export-cats-and-dogs-to-zambia-certificate-3928"
+  ],
+  "ZW": [
+   "https://www.gov.uk/export-health-certificates/export-cats-and-dogs-to-zimbabwe-certificate-3929"
   ]
  },
  "failed": {
@@ -387,7 +440,7 @@
   "http://portal.nebih.gov.hu/-/kedvtelesbol-tartott-allatok-utaztatasara-vonatkozo-tajekoztato": "HTTP Error 404: not found",
   "http://www.ansvsa.ro/?pag=903": "<urlopen error [Errno 101] Network is unreachable>",
   "http://www.minagric.gr/index.php/en/citizen-menu/pets-menu": "HTTP Error 403: Forbidden",
-  "http://www.svssr.sk/zvierata/spolocenske.php": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.svssr.sk'. (_ssl.c:1010)>",
+  "http://www.svssr.sk/zvierata/spolocenske.php": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.svssr.sk'. (_ssl.c:1011)>",
   "https://agricultureservices.gov.mt/en/vrd/Pages/travelPet.aspx": "<urlopen error [Errno -2] Name or service not known>",
   "https://bfsa.egov.bg/wps/portal/bfsa-web/activities/animal.health.and.welfare/humanno-otnoshenie/pets-animals": "<urlopen error timed out>",
   "https://daph.gov.lk/services/imp1": "<urlopen error timed out>",
@@ -411,7 +464,7 @@
   "https://micor.agriculture.gov.au/live-animals/tonga/cats": "The read operation timed out",
   "https://micor.agriculture.gov.au/live-animals/tonga/dogs": "The read operation timed out",
   "https://micor.agriculture.gov.au/live-animals/vanuatu/dogs": "The read operation timed out",
-  "https://namibiatradeportal.gov.na/trade-goods/procedure-details/view_express_entity/1173": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+  "https://namibiatradeportal.gov.na/trade-goods/procedure-details/view_express_entity/1173": "<urlopen error timed out>",
   "https://vmvt.lrv.lt/en/animal-health/travelling-with-pets/cats-dogs-or-ferrets-from-all-other-non-eu-countries-high-risk-countries/": "HTTP Error 403: Forbidden",
   "https://vmvt.lt/animal-health/travelling-pets?language=en": "HTTP Error 403: Forbidden",
   "https://www.agriculture.gov.au/biosecurity-trade/cats-dogs": "The read operation timed out",
@@ -419,23 +472,17 @@
   "https://www.agriculture.gov.au/biosecurity-trade/cats-dogs/how-to-import/live-cats-dogs-arriving-private-chartered-flights": "The read operation timed out",
   "https://www.agriculture.gov.au/biosecurity-trade/cats-dogs/how-to-import/step-by-step-guides/category-3-step-by-step-guide-for-dogs": "The read operation timed out",
   "https://www.agriculture.gov.au/biosecurity-trade/cats-dogs/rabies-neutralising-antibody": "The read operation timed out",
-  "https://www.argentina.gob.ar/senasa/requisitos-particulares-por-destino/mercosur-brasil-paraguay-uruguay": "HTTP Error 502: Bad Gateway",
-  "https://www.argentina.gob.ar/senasa/requisitos-particulares-por-destino/peru": "HTTP Error 502: Bad Gateway",
-  "https://www.baf.com.fj/?page_id=407": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.baf.com.fj'. (_ssl.c:1010)>",
-  "https://www.bai.gov.ph/Stakeholders/PetImport": "<urlopen error [Errno -3] Temporary failure in name resolution>",
   "https://www.chileatiende.gob.cl/fichas/2602-autorizacion-sanitaria-para-ingresar-a-chile-con-perros-gatos-y-hurones": "HTTP Error 403: Forbidden",
-  "https://www.gov.bw/business-compliance-agriculture-animal-husbandry/issuance-import-permit-live-animals-animal": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>",
   "https://www.gov.il/en/service/import_pets_cats_dogs": "HTTP Error 403: Forbidden",
-  "https://www.mapa.gob.es/en/ganaderia/temas/comercio-exterior-ganadero/desplazamiento-animales-compania/default.aspx": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>",
-  "https://www.moa.gov.jm/content/protocol-export-dogs-and-cats": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>",
-  "https://www.naqia.gov.pg/": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>",
-  "https://www.nda.gov.za/index.php/publication/423-import-export-policy-unit": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>",
-  "https://www.nda.gov.za/index.php/publication/439-animal-health": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>",
+  "https://www.mapa.gob.es/en/ganaderia/temas/comercio-exterior-ganadero/desplazamiento-animales-compania/default.aspx": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>",
+  "https://www.moa.gov.jm/content/protocol-export-dogs-and-cats": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+  "https://www.naqia.gov.pg/": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
+  "https://www.nda.gov.za/index.php/publication/423-import-export-policy-unit": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+  "https://www.nda.gov.za/index.php/publication/439-animal-health": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
   "https://www.norden.org/da/info-norden/rejse-med-hund-eller-kat-til-groenland": "HTTP Error 403: Forbidden",
-  "https://www.pettravel.gov.ie": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.pettravel.gov.ie'. (_ssl.c:1010)>",
+  "https://www.pettravel.gov.ie": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.pettravel.gov.ie'. (_ssl.c:1011)>",
   "https://www.regjeringen.no/en/aktuelt/travelling-with-dogs-to-norway/id3047847/": "HTTP Error 403: Forbidden",
   "https://www.senasag.gob.bo/index.php/institucional/unidades-nacionales/administracion/area-nacional-de-recursos-humano/category/5349-sanidad-animal?download=2278:requisitos-sanitarios-para-importar-animales-de-compania-terceros-paises": "HTTP Error 403: Forbidden",
-  "https://www.servizz.gov.mt/en/services/web-02315": "HTTP Error 403: Forbidden",
-  "https://www.wetgiw.gov.pl/english/travelling": "HTTP Error 503: Service Unavailable"
+  "https://www.servizz.gov.mt/en/services/web-02315": "HTTP Error 403: Forbidden"
  }
 }
