@@ -4,64 +4,104 @@
    "https://moccae.gov.ae/en/services/animal-health-certificate-for-export-re-export-of-live-animals",
    "https://www.moccae.gov.ae/en/services/import-permit-pets"
   ],
-  "AR": [
-   "https://www.argentina.gob.ar/noticias/vacaciones-de-invierno-cinco-pasos-para-viajar-con-mascotas-desde-la-argentina"
-  ],
   "AW": [
    "https://www.aphis.usda.gov/regionalization-evaluation-services/region-health-status"
+  ],
+  "BF": [
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/burkina-faso/conseils-aux-voyageurs-entree-sejour"
   ],
   "BH": [
    "https://services.bahrain.bh/wps/portal/en/BSP/GSX-UI-EServiceDetails?esID=2177"
   ],
+  "BJ": [
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/benin/conseils-aux-voyageurs-entree-sejour"
+  ],
   "BT": [
    "https://www.bbs.bt/?p=232904"
   ],
-  "CH": [
-   "https://www.blv.admin.ch/en/travelling-with-dogs-cats-and-ferrets"
+  "CI": [
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/cote-d-ivoire/conseils-aux-voyageurs-entree-sejour"
+  ],
+  "CK": [
+   "https://agriculture.gov.ck/animals/"
+  ],
+  "CO": [
+   "https://www.ica.gov.co/importacion-y-exportacion/otros-procedimientos/requisitos-para-importar-mascotas/ingreso-de-perros-y-gatos-a-colombia"
+  ],
+  "CZ": [
+   "https://en.svscr.cz/animal-health/travelling-with-pet-animals/"
+  ],
+  "DJ": [
+   "https://www.aphis.usda.gov/print/pdf/node/3735"
+  ],
+  "ER": [
+   "https://www.aphis.usda.gov/print/pdf/node/3735"
+  ],
+  "ES": [
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-spain"
+  ],
+  "FI": [
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-finland-malta-ireland-including-northern"
   ],
   "FR": [
-   "https://agriculture.gouv.fr/les-chiens-de-categorie-1-et-2-et-les-chiens-dangereux",
-   "https://agriculture.gouv.fr/ou-sont-effectues-les-controles-sps-aux-frontieres",
    "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-un-chien-chat-ou-furet",
    "https://www.douane.gouv.fr/particuliers/vous-voyagez/animaux-de-compagnie"
   ],
+  "GA": [
+   "https://www.aphis.usda.gov/print/pdf/node/3735"
+  ],
   "GB": [
+   "https://www.gov.uk/bring-pet-to-great-britain/which-pet-travel-document",
    "https://www.gov.uk/government/publications/pet-travel-approved-air-sea-rail-and-charter-routes-for-the-movement-of-pets/approved-air-routes-for-pet-travel"
   ],
-  "GG": [
-   "https://gov.gg/pettravelscheme"
+  "GI": [
+   "https://www.gov.uk/bring-pet-to-great-britain/which-pet-travel-document"
+  ],
+  "GP": [
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-france"
+  ],
+  "GT": [
+   "https://agn.gt/guatemala-emite-requisitos-para-ingreso-y-egreso-de-mascotas/"
+  ],
+  "GW": [
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/guinee-bissao/conseils-aux-voyageurs-entree-sejour"
   ],
   "GY": [
    "https://agriculture.gov.gy/?p=1995"
   ],
-  "HR": [
-   "http://www.veterinarstvo.hr/default.aspx?id=1083",
-   "http://www.veterinarstvo.hr/default.aspx?id=1170"
-  ],
   "ID": [
    "https://karantinaindonesia.go.id/"
+  ],
+  "IE": [
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-finland-malta-ireland-including-northern"
   ],
   "IM": [
    "https://gov.im/categories/travel-traffic-and-motoring/travelling-with-pets"
   ],
-  "IS": [
-   "https://www.mast.is/en/import-export/import-of-live-animals"
+  "IN": [
+   "https://indiainatlanta.gov.in/eoial_pages/Mjk5"
   ],
   "IT": [
    "http://www.salute.gov.it/portale/temi/p2_6.jsp?lingua=italiano&id=4278&area=cani&menu=viaggiare"
+  ],
+  "JP": [
+   "https://www.maff.go.jp/aqs/english/animal/dog/import-free.html"
   ],
   "KR": [
    "https://www.qia.go.kr/english/html/Animal_livestock/02AnimalLivestock_007-8.jsp",
    "https://www.qia.go.kr/english/html/Community_plaza/listqiaEngFaqAnswerWebAction.do"
   ],
-  "LI": [
-   "https://www.blv.admin.ch/en/travelling-with-dogs-cats-and-ferrets"
+  "MF": [
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-france"
   ],
   "MO": [
    "https://www.gov.mo/en/news/402620/"
   ],
-  "MU": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mauritius"
+  "MQ": [
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-france"
+  ],
+  "MT": [
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-finland-malta-ireland-including-northern"
   ],
   "MY": [
    "https://animalpassport.dvs.gov.my/portal-main/article-content?id=547a0544-1743-11ef-ba49-fa163eda1aa9"
@@ -69,10 +109,8 @@
   "MZ": [
    "https://aimnews.org/2024/04/02/governo-interdita-importacao-de-caes-perigosos/"
   ],
-  "NZ": [
-   "https://www.mpi.govt.nz/bring-send-to-nz/pets-travelling-to-nz/bringing-cats-and-dogs-to-nz/",
-   "https://www.mpi.govt.nz/bring-send-to-nz/pets-travelling-to-nz/bringing-cats-and-dogs-to-nz/bringing-cats-and-dogs-to-nz-using-the-2026-import-health-standard/step-by-step-guide-to-bringing-cats-and-dogs-to-nz-2026",
-   "https://www.mpi.govt.nz/dmsdocument/71909-Cats-and-Dogs-2026-Import-Health-Standard"
+  "NO": [
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-finland-malta-ireland-including-northern"
   ],
   "PE": [
    "https://www.gob.pe/institucion/senasa/noticias/1150430-midagri-lo-que-debes-saber-para-salir-o-ingresar-del-pais-con-tus-perros-y-gatos"
@@ -80,17 +118,23 @@
   "PF": [
    "https://www.mes-demarches.gov.pf/commencer/import-chien-chat-avion"
   ],
+  "PT": [
+   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-portugal"
+  ],
   "PY": [
    "https://senacsa.gov.py/servicios/sanidad-animal-identidad-y-trazabilidad/cuarentena/viajar-con-mascotas/"
   ],
-  "QA": [
-   "https://www.mpi.govt.nz/dmsdocument/64350/direct"
-  ],
-  "RU": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-russian-federation"
-  ],
   "SA": [
    "https://naama.sa"
+  ],
+  "SG": [
+   "https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/"
+  ],
+  "SZ": [
+   "https://www.aphis.usda.gov/print/pdf/node/3735"
+  ],
+  "TN": [
+   "https://diplomatie.belgium.be/fr/pays/tunisie/voyager-en-tunisie-conseils-aux-voyageurs/informations-pratiques-pour-la-tunisie"
   ],
   "TR": [
    "https://vskn.tarimorman.gov.tr/adnanmenderes/Duyuru/3/Yolcu-Beraberi-Kedi-Kopek-Seyahati"
@@ -101,9 +145,8 @@
   "US": [
    "https://www.aphis.usda.gov/regionalization-evaluation-services/region-health-status"
   ],
-  "ZA": [
-   "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-south-africa",
-   "https://www.gov.za/services/import/import-animals-and-animal-products"
+  "WS": [
+   "https://maf.gov.ws/biosecurity/"
   ]
  },
  "failed": {
@@ -112,7 +155,9 @@
   "http://portal.nebih.gov.hu/-/kedvtelesbol-tartott-allatok-utaztatasara-vonatkozo-tajekoztato": "HTTP Error 404: not found",
   "http://www.ansvsa.ro/?pag=903": "<urlopen error [Errno 101] Network is unreachable>",
   "http://www.minagric.gr/index.php/en/citizen-menu/pets-menu": "HTTP Error 403: Forbidden",
+  "http://www.moa.gov.cy/moa/vs/vs.nsf/vs07_gr/vs07_gr?OpenDocument": "Remote end closed connection without response",
   "http://www.svssr.sk/zvierata/spolocenske.php": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.svssr.sk'. (_ssl.c:1011)>",
+  "https://agriculture.go.ug/?p=3255": "The read operation timed out",
   "https://agricultureservices.gov.mt/en/vrd/Pages/travelPet.aspx": "<urlopen error [Errno -2] Name or service not known>",
   "https://bfsa.egov.bg/wps/portal/bfsa-web/activities/animal.health.and.welfare/humanno-otnoshenie/pets-animals": "<urlopen error timed out>",
   "https://daph.gov.lk/services/imp1": "<urlopen error timed out>",
@@ -141,14 +186,17 @@
   "https://www.agriculture.gov.au/biosecurity-trade/cats-dogs/how-to-import/live-cats-dogs-arriving-private-chartered-flights": "The read operation timed out",
   "https://www.agriculture.gov.au/biosecurity-trade/cats-dogs/how-to-import/step-by-step-guides/category-3-step-by-step-guide-for-dogs": "The read operation timed out",
   "https://www.agriculture.gov.au/biosecurity-trade/cats-dogs/rabies-neutralising-antibody": "The read operation timed out",
-  "https://www.bmleh.de/EN/topics/animals/pets-and-zoo-animals/pets-entry-regulation.html": "<urlopen error [Errno 104] Connection reset by peer>",
+  "https://www.argentina.gob.ar/noticias/vacaciones-de-invierno-cinco-pasos-para-viajar-con-mascotas-desde-la-argentina": "HTTP Error 502: Bad Gateway",
   "https://www.chileatiende.gob.cl/fichas/2602-autorizacion-sanitaria-para-ingresar-a-chile-con-perros-gatos-y-hurones": "HTTP Error 403: Forbidden",
+  "https://www.gacetaoficial.gob.cu/es/resolucion-165-de-2026-de-ministerio-de-la-agricultura": "HTTP Error 403: Forbidden",
   "https://www.gov.br/agricultura/pt-br/assuntos/vigilancia-agropecuaria/animais-estimacao/entrar-no-brasil": "<urlopen error [Errno 104] Connection reset by peer>",
   "https://www.gov.br/pt-br/servicos/viajar-para-outro-pais-com-seu-cao-ou-gato-chile-cvi": "<urlopen error [Errno 104] Connection reset by peer>",
   "https://www.gov.bw/business-compliance-agriculture-animal-husbandry/issuance-import-permit-live-animals-animal": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
   "https://www.gov.il/en/service/import_pets_cats_dogs": "HTTP Error 403: Forbidden",
+  "https://www.gov.je/Industry/PetsAndLivestock/PetMovements/pages/pettravelscheme.aspx": "The read operation timed out",
   "https://www.govt.lc/services/veterinary-import-permit": "HTTP Error 307: Temporary Redirect",
-  "https://www.mapa.gob.es/en/ganaderia/temas/comercio-exterior-ganadero/desplazamiento-animales-compania/default.aspx": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>",
+  "https://www.health.belgium.be/en/themes/animals-plants/cites-belgie/everything-you-need-know-travelling-your-pets": "Remote end closed connection without response",
+  "https://www.migration.gov.rw/1-1/travel-assistance": "<urlopen error timed out>",
   "https://www.moa.gov.jm/content/protocol-export-dogs-and-cats": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
   "https://www.naqia.gov.pg/": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
   "https://www.nda.gov.za/index.php/publication/423-import-export-policy-unit": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
